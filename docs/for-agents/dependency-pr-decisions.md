@@ -13,7 +13,7 @@ Decision for each of the 13 open Dependabot/Renovate PRs, resolved in the groupe
 | #105 | setup-node → v7 | Superseded | Same change as #34. |
 | #106 | setup-python → v7 | Superseded | Same change as #35. |
 | #122 | image-size → v2 — was red | Fixed | Moved to image-size-next 2.1.1; the obsolete `image-size-next@1.2.2` patch was dropped. |
-| #123 | `js-yaml@<4` → 5.5.0 | **Closed, not viable** (not applied) | `js-yaml@<4` stays pinned at 3.15.1. Consumers of js-yaml 3.x (e.g. via gray-matter) rely on the 3.x API such as `safeLoad`; a major jump through an override is unsafe. |
+| #123 | `js-yaml@<4` → 5.5.0 | **Closed, not viable** (not applied) | `js-yaml@<4` is pinned at 3.15.3 (patch). Consumers of js-yaml 3.x (e.g. via gray-matter) rely on the 3.x API such as `safeLoad`; a major jump through an override is unsafe. |
 | #124 | `js-yaml@>=4 <5` → 5.5.0 | Superseded | Applied as `js-yaml@>=4 <6: 5.5.0` in `pnpm-workspace.yaml`. |
 | #125 | `minimatch@8>brace-expansion` → 5 | Closed, not viable | `glob@9 → minimatch@8` needs the CJS default export of brace-expansion 2.x; kept at 2.1.7 (see the comment in `pnpm-workspace.yaml`). |
 | #126 | nanoid → 6 | Closed, not viable | nanoid stays pinned at 3.3.18 by override in `pnpm-workspace.yaml`; a major bump was not applied. |
